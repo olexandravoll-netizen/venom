@@ -1,0 +1,7 @@
+echo "# venom" >> README.md 
+git init 
+git add README.md 
+git commit -m "перший коміт" 
+git branch -M main 
+git remote add origin https://github.com/olexandravoll-netizen/venom.git
+ git push -u origin main
